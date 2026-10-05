@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <input type="number" id="principle" placeholder="principle" />
+    <input type="number" id="interest" placeholder="interest" />
+      <input type="number" id="time" placeholder="time" />
+      <button id="button" >Calculate</button>
+
+  <script >
+     let principle = document.getElementById("principle");
+        let interest = document.getElementById("interest");
+        let time = document.getElementById("time");
+        let button = document.getElementById("button");
+
+
+    button.addEventListener ("click",()=>{
+
+
+            let p = Number(principle.value);
+            let r = Number(interest.value);
+            let t = Number(time.value);
+
+            let simpleInterest = (p * r * t) / 100;
+
+            let totalAmount = p + simpleInterest;
+
+                result.innerHTML =
+                "Simple Interest: " + simpleInterest +
+                "<br>Total Amount: " + totalAmount;
+
+    })
+
+  </script>
+</body>
+</html>
